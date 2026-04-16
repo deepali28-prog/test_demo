@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="demo"></p>
+
+    <!-- <script>
+        (function () {
+            let text = "Hello! I called myself...";
+
+            document.getElementById("demo").innerHTML = text;
+        })();
+    </script> -->
+
+    <!-- <script>
+        (function (name) {
+            let text = "Hello " + name;
+            document.getElementById("demo").innerHTML = text;
+        })("John Doe");
+    </script> -->
+
+    <script>
+        const counter = (function () {
+            let value = 0;
+            return {
+                increment () {value++;},
+                get() {return value;}
+            };
+        })();
+
+        counter.increment();
+        let x = counter.get();
+
+        document.getElementById("demo").innerHTML = x;
+    </script>
+</body>
+
+</html>

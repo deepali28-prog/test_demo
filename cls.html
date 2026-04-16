@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="demo"></p>
+
+    <!-- <script>
+        class Car {
+            constructor(name,year) {
+                this.name = name;
+                this.year = year;
+            }
+        }
+
+        const myCar1 = new Car("Ford", 2014);
+        const myCar2 = new Car("Audi", 2019);
+
+        document.getElementById("demo").innerHTML = myCar1.name + " " + myCar2.name;
+    </script> -->
+
+    <!-- <script>
+        class Car {
+            constructor(name, year) {
+                this.name = name;
+                this.year = year;
+            }
+        
+
+        age() {
+            //date = new Date()
+            const date = new Date();
+            return date.getFullYear() - this.year;
+        }
+
+        // age(x) {
+        //     return x - this.year;
+        // }
+    }
+
+    const date = new Date();
+    let year = date.getFullYear()
+
+    const myCar = new Car("Ford", 2014);
+    document.getElementById("demo").innerHTML = "My Car is: " + myCar.age() + " years old.";
+    </script> -->
+
+    <!-- <script>
+        class Car {
+            constructor(brand) {
+                this.carname = brand;
+            }
+            present() {
+                return 'I have a ' + this.carname;
+            }
+        }
+
+        class Model extends Car {
+            constructor(brand, mod) {
+                super(brand);
+                this.model = mod;
+            }
+            show() {
+                return this.present() + ', It is a ' + this.model;
+            }
+        }
+
+        const myCar = new Model("Ford", "Mustang");
+        document.getElementById("demo").innerHTML = myCar.show();
+    </script> -->
+
+    <!-- <script>
+        class Car {
+            constructor(brand) {
+                this._carname = brand;
+            }
+            get carname() {
+                return this._carname;
+            }
+            set carname(x) {
+                this._carname = x ;
+            }
+        }
+
+        const myCar = new Car("Ford");
+
+        document.getElementById("demo").innerHTML = myCar.carname;
+    </script> -->
+
+    <!-- <script>
+        class Car {
+            constructor(brand) {
+                this._carname = brand;
+            }
+            set carname(x) {
+                this._carname = x;
+            }
+            get carname() {
+                return this._carname;
+            }
+        }
+
+        const myCar = new Car("Ford");
+        myCar.carname = "Volvo";
+        document.getElementById("demo").innerHTML = myCar.carname;
+    </script> -->
+
+    <!-- <script>
+        class Car {
+            constructor(brand) {
+                this.carname = brand;
+            }
+        }
+
+        const myCar = new Car("Ford");
+        document.getElementById("demo").innerHTML = myCar.carname;
+    </script> -->
+
+    <script>
+        class Car {
+            constructor(name){
+                this.name = name;
+            }
+            static hello(x) {
+                return "Hello! " + x.name;
+            }
+        }
+
+        const myCar = new Car("Ford");
+
+        document.getElementById("demo").innerHTML = Car.hello(myCar);
+    </script>
+
+</body>
+
+</html>

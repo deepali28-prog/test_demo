@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="demo"></p>
+    <script>
+        // let text = "Is this all there is?";
+        // const pattern = /is/g;
+
+        // let result = text.match(pattern);
+
+        // document.getElementById("demo").innerHTML = result;
+
+        // let text = "aaaabb";
+        // const pattern = /(aa)(bb)/d;
+
+        // let result = text.match(pattern);
+
+        // document.getElementById("demo").innerHTML = result;
+
+        // let text = "Line\nLine.";
+        // const pattern = /Line./gs;
+
+        // let result = text.match(pattern);
+
+        // document.getElementById("demo").innerHTML = result;
+
+        // let text = "abc def ghi";
+        // const pattern = /\w+/y;
+
+        // pattern.lastIndex = 4;
+        // let result = text.match(pattern);
+
+        // document.getElementById("demo").innerHTML = result;
+
+        // let text = "abc def ghi";
+        // const pattern = /\w+/;
+
+        // pattern.lastIndex = 4;
+        // let result = text.match(pattern);
+
+        // document.getElementById("demo").innerHTML = result;
+
+        // let text = "䷀";
+        // const pattern = /\u{04DC0}/u;
+
+        // let result = pattern.test(text);
+
+        // document.getElementById("demo").innerHTML = result;
+
+        // let text = "Hello 😄";
+        // const pattern = /\p{Emoji}/v;
+
+        // let result = pattern.test(text);
+
+        // document.getElementById("demo").innerHTML = result;
+
+        let text = "W3Schools tutorials.";
+        const pattern = /(?i:W3Schools) tutorials/;
+        let result = pattern.test(text);
+
+        document.getElementById("demo").innerHTML = result;
+    </script>
+</body>
+
+</html>

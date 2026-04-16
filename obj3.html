@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <p id="demo"></p>
+   
+   <script>
+    const fruits = [
+        {name:"apples",quantity:300},
+        {name:"bananas",quantity:500},
+        {name:"oranges",quantity:200},
+        {name:"Kiwi",quantity:150}
+    ];
+
+    function myCallback({quantity}) {
+        return quantity > 200 ? "Ok" : "low";
+    }
+
+    const result = Object.groupBy(fruits,myCallback);
+
+    let text = "These fruits are Ok: <br>";
+    for (let[x,y] of result.Ok.entries()) {
+        text += y.name + " " + y.quantity + "<br>";
+    }
+
+    text += "<br>These fruits are low: <br>";
+    for (let[x,y] of result.low.entries()) {
+        text += y.name + " " + y.quantity + "<br>";
+    }
+
+    document.getElementById("demo").innerHTML = text;
+    
+   </script>
+</body>
+</html>
